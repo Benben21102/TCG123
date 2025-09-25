@@ -1,0 +1,68 @@
+body {
+  background: #2e2e2e;
+  font-family: 'Georgia', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 250px;
+  height: 350px;
+  background: #f2e3c6;
+  border: 4px solid #000;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.title-bar {
+  background: #d4b066;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.mana {
+  background: #6b5bd4;
+  color: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  text-align: center;
+  line-height: 32px;
+  font-weight: bold;
+}
+
+.art {
+  flex-grow: 1;
+  object-fit: cover;
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+}
+
+.text-box {
+  padding: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.health {
+  background: #d33;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  line-height: 40px;
+  font-size: 18px;
+  align-self: flex-end;
+  margin: 5px;
+}
